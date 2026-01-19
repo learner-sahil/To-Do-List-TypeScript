@@ -1,0 +1,28 @@
+  /* color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+ */
+ *{
+  margin: 0;
+  padding: 0;
+  border: 1px solid black;
+ }
+
+ h1{
+  text-align: center;
+ }
+ .myform > button{
+  width: max-content;
+  height: 60px;
+ }
+ .myform > input{
+  margin: 0px;
+  width: 30vw;
+  height: 60px;
+ }
+ .containerList{
+  margin-top: 20px;
+ }
+ .isChecked{
+  text-decoration: line-through;
+ }
